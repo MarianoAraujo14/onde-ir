@@ -62,6 +62,11 @@ margin: 0px;
 padding: 0px;
 }
 
+.logo img{
+
+    width: 210px;
+}
+
 .menu{
 
     color: rgb(179, 176, 7);
