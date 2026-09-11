@@ -21,8 +21,6 @@
     font-style: normal;
 }
 
-
-
 /* esses sao os codigos gerais do site*/
 
 :root{
@@ -34,33 +32,40 @@
 }
 
 
-nav{
+.menu-checkbox{
+
+    display: none;
+}
+
+.btn-hamburguer{
+
+    display: none;
+}
+
+header{
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+background-image: linear-gradient(to right, #0d2c41, #194663, #215778);
+border-radius: 8px;
+position: relative;
+}
+
+.navegacao ul{
+
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: row;
+    list-style: none;
     font-family: Rajini, sans-serif;
     font-size: 1.5em;
-    font-weight: bold;
-    border-radius: 4px;
-    background-image: linear-gradient(to left, #0d2c41, #194663, #215778);
-    margin: auto;
-    padding: 8px;
-   
-}
-
-header ul{
-
-    list-style: none;
+    font-weight: 700;
+    font-style: normal;
+    gap: 10px;
+    padding: 16px 16px 16px 16px;
     margin: 0px;
-    padding: 0px;
 }
 
-.navegacao{
-display: flex;
-gap: 15px;
-margin: 0px;
-padding: 0px;
-}
 
 .logo img{
 
@@ -71,18 +76,9 @@ padding: 0px;
 
     color: rgb(179, 176, 7);
     text-decoration: none;
-    padding: 4px;
-    margin: 4px;
-    border-radius: 4px;
 }
 
-.menu:hover{
-
-    background-color: rgb(179, 176, 7);
-    color:  rgb(25, 70, 99)
-    }
-    
-    h1{
+h1{
 
     font-family: Rajini, sans-serif;
     font-size: 2.2em;
@@ -416,6 +412,12 @@ footer p{
     margin: 0px;
 }
 
+.footer-links, .sociais, .sociais2 {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0;
+}
+
 .sociais{
 
     list-style: none;
@@ -456,9 +458,74 @@ width:35px;
 }
 
 .footer-bottom img{
+    
+    width: 150px;
     padding-top: 8px;
+    padding-bottom: 10px;
+}
 
-    padding-bottom: 40px;
+.footer-bottom {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(179, 176, 7, 0.3);
+}
+
+@media (max-width: 768px) {
+    footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 20px 10px;
+    }
+    
+    .footer-bottom img {
+        display: none;
+    }
+
+    .footer-bottom {
+        margin-top: 10px;
+        padding-top: 10px;
+    }
+}
+
+@media (max-width: 768px){
+    
+    .navegacao {
+        display: none;
+        width: 45%;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: auto;
+        z-index: 1000;
+    }
+
+    .btn-hamburguer {
+        display: block;
+        color: var(--cortextopadrao);
+        font-size: 60px;
+        padding-right: 10px;
+        cursor: pointer;
+    }
+
+    .navegacao ul {
+        flex-direction: column;
+        padding: 20px;
+        background-color: var(--cortextopadrao);
+    }
+
+    .menu{
+        
+        color: var(--corfundopadrao);
+       }
+
+    .menu-checkbox:checked ~ .navegacao {
+        display: block;
+    }
 }
 
 /* esses são os codicos da pagina quem somos*/
@@ -513,4 +580,6 @@ width:35px;
         0px 0px 6px rgba(0, 0, 0, 0.08), 
         0px 8px 16px rgba(0, 0, 0, 0.10);
 }
+
+
 
