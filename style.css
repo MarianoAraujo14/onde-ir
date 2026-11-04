@@ -38,11 +38,10 @@
 /* esses sao os codigos gerais do site*/
 
 :root{
-    --corfundopadrao: #0d2c41; 
-    --cortextopadrao: #b3b007;
-    --cordestaque:  #aa7605;
-    --coraltrnativa: #194663;
-    --coralternativa2: #215778;
+    --corfundopadrao: #19635f; 
+    --cortextopadrao: #d4a359;
+    --cordestaque:  #c78e25;
+    --coraltrnativa: #207e7e;
 }
 
 
@@ -61,9 +60,10 @@ header{
 display: flex;
 align-items: center;
 justify-content: space-between;
-background-image: linear-gradient(to right, #194563, #215778);
+background-image: linear-gradient(to right, #19635f, #207e7e);
 border-radius: 8px;
 position: relative;
+margin-bottom: 14px;
 }
 
 .navegacao ul{
@@ -88,14 +88,12 @@ position: relative;
 
 .menu{
 
-    color: rgb(179, 176, 7);
+    color: #d4a359;
     text-decoration: none;
     padding: 8px;
 }
 
 .menu:hover{
-background-color:#f8f8a8;
-border-radius: 8px;
 text-decoration: underline;
 }
 
@@ -105,7 +103,7 @@ h1{
     font-size: 2.2em;
     font-weight: 700;
     font-style: normal;
-    color: var(--coraltrnativa);
+    color: #217878;
     text-align: center;
     text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.15);
 }
@@ -120,7 +118,7 @@ h2{
     font-style: normal;
     border-radius: 6px;
     padding: 8px;
-    background-image: linear-gradient(to right, #194563, #215778, #2157782c);
+    background-image: linear-gradient(to right, #1e7773, #2a9797, #2178782c);
     color: var(--cortextopadrao);
 }
 
@@ -298,7 +296,7 @@ box-shadow:
     font-size: 1em;
     font-weight: normal;
     display: inline-block;          
-    background-color: var(--coraltrnativa);   
+    background-image: linear-gradient(to bottom, #1e7773, #2a9797);  
     color: var(--cortextopadrao);            
     text-align: center;      
     padding: 11px 22px;           
@@ -307,12 +305,6 @@ box-shadow:
     margin-top: 10px; 
     margin-left: 10px;
     transition: all 0.2s ease;      
-}
-
-.btn-normal:hover{
-
-    background-color: var(--cortextopadrao);
-    color: var(--coraltrnativa); 
 }
 
 body{
@@ -512,7 +504,7 @@ width:35px;
     }
     
     .footer-bottom img {
-        display: none;
+        display: block;
     }
 
     .footer-bottom {
@@ -639,6 +631,15 @@ width:35px;
 
 
 
+}
+
+/* Esses são codigos da pagina descubra*/
+
+.miniatura{
+
+display: flex;
+flex-direction: row;
+list-style: none;
 }
 
 

@@ -1,11 +1,97 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>calendario</title>
+    <link rel="shortcut icon" href="../Imagens/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../style.css">
+    <title>Calendario</title>
 </head>
 <body>
+
+    <header>
+        
+        <div class="logo">
+                 <a href="../index.html"><img src="../Imagens/Logo-onde-ir-ibia.webp" alt="Logo Onde Ir Ibiá"></a>
+                </div>
+
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+
+            <label for="menu-toggle" class="btn-hamburguer">☰</label>
+            
+          <nav class="navegacao">
+            <ul>
+ <li><a href="../index.html" class="menu">Inicio</a></li> 
+ <li><a href="../quem-somos.html" class="menu">Quem Somos</a></li>
+ <li><a href="../contato.html" class="menu">Contato</a></li>
+ <li><a href="../descubra.html" class="menu">Descubra</a></li>
+            </ul>     
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Seção principal que abriga o calendário de eventos -->
+<section class="calendario-container">
+    <h2>Calendário de Eventos de Ibiá</h2>
+    
+    <!-- Bloco que segura os botões dos meses -->
+    <div class="grid-meses">
+        
+        <!-- Cada mês é um <button> independente -->
+        <button class="card-mes" data-mes="janeiro">
+            <span class="triangulo-bg">►</span>
+            <span class="texto-mes">JAN</span>
+        </button>
+
+        <button class="card-mes" data-mes="fevereiro">
+            <span class="triangulo-bg">►</span>
+            <span class="texto-mes">FEV</span>
+        </button>
+
+        <button class="card-mes" data-mes="marco">
+            <span class="triangulo-bg">►</span>
+            <span class="texto-mes">MAR</span>
+        </button>
+
+        <button class="card-mes" data-mes="marco">
+            <span class="triangulo-bg">►</span>
+            <span class="texto-mes">ABR</span>
+        </button>
+
+        <button class="card-mes" data-mes="marco">
+            <span class="triangulo-bg">►</span>
+            <span class="texto-mes">JUN</span>
+        </button>
+
+        <button class="card-mes" data-mes="marco">
+            <span class="triangulo-bg">►</span>
+            <span class="texto-mes">JUL</span>
+        </button>
+
+        <button class="card-mes" data-mes="fevereiro">
+            <span class="triangulo-bg">►</span>
+            <span class="texto-mes">AGO</span>
+        </button>
+
+        <button class="card-mes" data-mes="marco">
+            <span class="triangulo-bg">►</span>
+            <span class="texto-mes">SET</span>
+        </button>
+
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+    </main>
     
 </body>
 </html>
