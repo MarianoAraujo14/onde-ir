@@ -38,10 +38,11 @@
 /* esses sao os codigos gerais do site*/
 
 :root{
-    --corfundopadrao: #19635f; 
-    --cortextopadrao: #d4a359;
+    --corfundodestaque1: #19635f; 
+    --cortextodestaque: #d4a359;
     --cordestaque:  #c78e25;
-    --coraltrnativa: #207e7e;
+    --corfundodestaque2: #207e7e;
+    --corfundodosite: #785d2131;
 }
 
 
@@ -114,19 +115,19 @@ h2{
     font-size: 1.9em;
     margin-top: 0px;
     margin-bottom: 0px;
-    font-weight: bold;
+    border-top: 3px solid var(--cordestaque);
+    font-weight:normal;
     font-style: normal;
-    border-radius: 6px;
     padding: 8px;
-    background-image: linear-gradient(to right, #1e7773, #2a9797, #2178782c);
-    color: var(--cortextopadrao);
+    color: #19635f;
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.329);
 }
 
 h3 {
 
     font-family: Rajini, sans-serif;
     font-size: 1.4em;
-    font-weight: 180;
+    font-weight: 140;
     font-style: normal;
     margin-top: 10px;
     margin-bottom: 5px;
@@ -160,7 +161,7 @@ h3 {
 
 .btn-filtro {
     display: inline-block;
-    color: var(--coraltrnativa);
+    color: var(--corfundodestaque2);
     background-color: var(--cordestaque);
     text-decoration: none;
     border-radius: 20px;
@@ -176,8 +177,9 @@ h3 {
 
 
 .btn-filtro:hover, .btn-filtro:focus{
+
     color: var(--cordestaque);
-    background-color: var(--coraltrnativa);
+    background-color: var(--corfundodestaque2);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
     transform: translateY(-1px);
     outline: none;
@@ -297,14 +299,22 @@ box-shadow:
     font-weight: normal;
     display: inline-block;          
     background-image: linear-gradient(to bottom, #1e7773, #2a9797);  
-    color: var(--cortextopadrao);            
+    color:var(--cordestaque);            
     text-align: center;      
     padding: 11px 22px;           
     text-decoration: none;          
     border-radius: 8px;      
     margin-top: 10px; 
     margin-left: 10px;
-    transition: all 0.2s ease;      
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-normal:hover{
+
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    filter: brightness(1.1);
 }
 
 body{
@@ -313,7 +323,7 @@ body{
     font-size: 1.2em;
     font-style: normal;
     font-weight: normal;
-    background-color: #2157781c;
+    background-color: #785d2131;
 }
 
 .cards-publicos{
@@ -342,9 +352,26 @@ body{
     0px 8px 16px rgba(0, 0, 0, 0.18);
 }
 
+.selo-servico {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: #c78e25;
+    font-weight: 600;
+    font-size: 1.8em;
+}
+
+.selo-servico .sinal-mais {
+    color: var(--cordestaque);
+    margin: 0 6px;
+    font-weight: bold;
+}
+
 .card-servicos-publicos img {
     border-radius: 6px;
-    margin-bottom: 15px;
+    margin-bottom: 4px;
     width: 100%;
     min-width: 240px;
 }
@@ -385,7 +412,7 @@ p{
 
 footer{
     
-    background-image: linear-gradient(to right, rgb(25, 70, 99), rgb(33, 87, 120));
+    background-image: linear-gradient(to right, #19635f, #207e7e);
     color: rgb(179, 176, 7);
     display: flex;
     flex-direction: row;
@@ -562,6 +589,9 @@ width:35px;
     width: 85%;
     max-width: 950px;
     margin: 30px auto;
+    border: 1px;
+    border-color:var(--corfundodestaque2);
+    border-style: solid;
     border-radius: 16px;
     box-shadow: 
         0px 0px 6px rgba(0, 0, 0, 0.08), 
@@ -570,7 +600,7 @@ width:35px;
 
 .respostas {
     background-color: rgb(255, 255, 255);
-    border: 1px solid var(--coraltrnativa);
+    border: 1px solid var(--corfundodestaque2);
     border-radius: 16px;
     margin: 20px auto;
     padding: 18px 24px;
@@ -581,7 +611,7 @@ width:35px;
 }
 
 .pergunta {
-    color: var(--coraltrnativa);
+    color: var(--corfundodestaque1);
     font-family: Rajini, sans-serif;
     font-weight: bold;
     font-style: normal;
@@ -619,7 +649,7 @@ width:35px;
     color: var(--cortextopadrao);
     text-decoration: none;
     display:block;
-    background-image: linear-gradient(#0d2c41c2, #194563, #215778de);
+    background-image: linear-gradient(to bottom, #19635f, #207e7e);
     padding: 8px;
     margin: 8px;
     text-align: center;
@@ -627,10 +657,6 @@ width:35px;
     font-family: rajini, sans-serif;
     border-radius: 23px;
     max-width: 300px;
-    
-
-
-
 }
 
 /* Esses são codigos da pagina descubra*/
