@@ -414,6 +414,7 @@ footer{
     
     background-image: linear-gradient(to right, #19635f, #207e7e);
     color: rgb(179, 176, 7);
+    margin-top: 8px;
     display: flex;
     flex-direction: row;
     padding: 8px;
@@ -659,13 +660,92 @@ width:35px;
     max-width: 300px;
 }
 
+.secao-anuncie{
+
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.vantagens-grid{
+
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.vantagem-card {
+    border-radius: 8px;
+    background-image: linear-gradient(to right, #19635f, #207e7e);
+    padding: 20px;
+    color: rgb(238, 238, 238);
+    flex: 1;
+    min-width: 260px;
+    max-width: 320px;
+    box-sizing: border-box;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+.vantagem-card:hover{
+
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    filter: brightness(1.1);
+}
+
+.btn-whatsapp-comercial{
+
+   background-color: #25D366;
+    margin: 20px auto;
+    padding: 14px 40px;
+    border-radius: 18px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+     transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  }
+
+.anuncie-chamada{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+   
+}
+
+.btn-whatsapp-comercial:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(3, 3, 2, 0.3);
+    filter: brightness(1.05);
+}
+
+.cards_planos{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.iniciar{
+
+    background-color: #ffffff;
+    align-items: center;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    border: 1px solid var(--cordestaque);
+}
+
 /* Esses são codigos da pagina descubra*/
 
 .miniatura{
 
 display: flex;
 flex-direction: row;
-list-style: none;
 }
 
 
