@@ -170,6 +170,7 @@ h3 {
     font-weight: bold;
     white-space: nowrap;
     margin-bottom: 8px;
+    margin-top: 8px;
     cursor: pointer;
     border: none;
     transition: all 0.2s ease;
@@ -178,11 +179,9 @@ h3 {
 
 .btn-filtro:hover, .btn-filtro:focus{
 
-    color: var(--cordestaque);
-    background-color: var(--corfundodestaque2);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
-    transform: translateY(-1px);
-    outline: none;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    filter: brightness(1.1);
    }
 
 
@@ -288,20 +287,21 @@ box-shadow:
 
 .btn-emergencia:hover{
 
-    background-color: rgb(255, 255, 255);
-    color: red;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    filter: brightness(1.1);
     }
 
 .btn-normal{
 
-    font-family: Rajini,'Times New Roman', Times, serif;
+    font-family: Rajini, sans-serif;
     font-size: 1em;
     font-weight: normal;
     display: inline-block;          
     background-image: linear-gradient(to bottom, #1e7773, #2a9797);  
     color:var(--cordestaque);            
     text-align: center;      
-    padding: 11px 22px;           
+    padding: 8px 16px;           
     text-decoration: none;          
     border-radius: 8px;      
     margin-top: 10px; 
@@ -317,6 +317,29 @@ box-shadow:
     filter: brightness(1.1);
 }
 
+.btn-comercial{
+
+    font-family: Rajini,sans-serif;
+    font-size: 1em;
+    font-weight: normal;
+    display: inline-block;          
+    background-image: linear-gradient(to bottom,  #c78e25, #f3a601e3);
+    color: var(--corfundodestaque2);        
+    text-align: center;      
+    padding: 11px 22px;           
+    text-decoration: none;          
+    border-radius: 8px;
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-comercial:hover{
+
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    filter: brightness(1.1);
+}
+
 body{
 
     font-family: Genos, sans-serif;
@@ -324,6 +347,68 @@ body{
     font-style: normal;
     font-weight: normal;
     background-color: #785d2131;
+}
+
+.comercio{
+
+    display: flex;
+    list-style: none;
+    display: flex;
+    margin-bottom: 0px;
+    padding-bottom: 14px;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.comercial{
+
+    padding: 20px;
+    border-radius: 8px;
+    width: 270px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.institucional{
+
+    font-family: Rajini, sans-serif;
+    color: var(--corfundodestaque2);
+    text-decoration: none;
+}
+
+.nossas-redes{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nossas-redes h4{
+
+    margin: 8px;
+}
+
+.rede-comercial{
+
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 10px;
+}
+
+.selo-redes{
+
+    margin-right: 25px;
+}
+
+.rede-comercial img{
+   
+    width: 25px;
 }
 
 .cards-publicos{
@@ -379,7 +464,7 @@ body{
 .texto-curto{
 
     display: block;
-    color: var(--coraltrnativa);
+    color: var(--corfundodestaque2);
     font-weight: bold;
     margin-top: 8px;
 }
@@ -502,7 +587,7 @@ width:35px;
 
     text-decoration: none;
     display:flex;
-    color: rgb(179, 176, 7);
+    color: var(--cordestaque);
     font-size: 20px;
 }
 
