@@ -88,8 +88,7 @@ margin-bottom: 14px;
 }
 
 .menu{
-
-    color: #d4a359;
+    color: var(--cordestaque);
     text-decoration: none;
     padding: 8px;
 }
@@ -366,12 +365,17 @@ body{
 
     padding: 20px;
     border-radius: 8px;
-    min-width: 260px;
+    min-width: 290px;
     background-color: rgb(255, 255, 255);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     text-align: center;
+}
+
+.comercial img{
+
+    border-radius: 8px;
 }
 
 .institucional{
@@ -422,6 +426,15 @@ body{
     scroll-behavior: smooth;
     scrollbar-width: none;
     }
+
+#servicos-publicos h2{
+
+    color: var(--cordestaque);
+    text-align: center;
+    font-size: 2.4em;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
 
 .card-servicos-publicos{
     border-radius: 8px;
@@ -498,7 +511,7 @@ p{
 footer{
     
     background-image: linear-gradient(to right, #19635f, #207e7e);
-    color: rgb(179, 176, 7);
+    color: #c78e25;
     margin-top: 8px;
     display: flex;
     flex-direction: row;
@@ -521,7 +534,7 @@ footer{
 }
 
 .footer-menu{
-    color: rgb(179, 176, 7);
+    color: var(--cordestaque);
     text-decoration: none;
     padding: 2px;
     margin: 8px;
@@ -587,7 +600,7 @@ width:35px;
 
     text-decoration: none;
     display:flex;
-    color: var(--cordestaque);
+    color:var(--cordestaque) ;
     font-size: 20px;
 }
 
@@ -605,7 +618,7 @@ width:35px;
     align-items: center;
     margin-top: 15px;
     padding-top: 15px;
-    border-top: 1px solid rgba(179, 176, 7, 0.3);
+    border-top: 1px solid #c78e25;
 }
 
 @media (max-width: 768px) {
@@ -640,7 +653,7 @@ width:35px;
 
     .btn-hamburguer {
         display: block;
-        color: var(--cortextopadrao);
+        color: var(--cordestaque);
         font-size: 60px;
         padding-right: 10px;
         cursor: pointer;
@@ -649,12 +662,12 @@ width:35px;
     .navegacao ul {
         flex-direction: column;
         padding: 20px;
-        background-color: var(--cortextopadrao);
+        background-color: var(--corfundodestaque2);
     }
 
     .menu{
-        
-        color: var(--corfundopadrao);
+
+        color: var(--cordestaque);
        }
 
     .menu-checkbox:checked ~ .navegacao {
@@ -721,8 +734,6 @@ width:35px;
 /* Esses codigos são da pagina contato*/
 
 .secao-fale-conosco{
-    
-    background-color: #f8fafc;
     margin-bottom: 12px;
     padding: 8px;
     display: flex;
@@ -731,8 +742,8 @@ width:35px;
 }
 
 .contato{
-
-    color: var(--cortextopadrao);
+    
+    color: var(--cordestaque);
     text-decoration: none;
     display:block;
     background-image: linear-gradient(to bottom, #19635f, #207e7e);
@@ -745,10 +756,15 @@ width:35px;
     max-width: 300px;
 }
 
+.contato:hover{
+
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    filter: brightness(1.1);
+}
+
 .secao-anuncie{
 
-    background-color: #ffffff;
-    border-radius: 8px;
     padding: 20px;
     display: flex;
     flex-direction: column;
@@ -782,6 +798,27 @@ width:35px;
     filter: brightness(1.1);
 }
 
+.cards-planos{
+    
+    display: flex;
+    margin-bottom: 0px;
+    padding-bottom: 14px;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.opcoes{
+
+    border-radius: 8px;
+    padding: 10px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
 .btn-whatsapp-comercial{
 
    background-color: #25D366;
@@ -808,21 +845,13 @@ width:35px;
     filter: brightness(1.05);
 }
 
-.cards_planos{
-    display: flex;
-    flex-direction: row;
-    gap: 40px;
-}
+.preco{
 
-.iniciar{
+    color: var(--cordestaque);
+    font-size: 1.4em;
 
-    background-color: #ffffff;
-    align-items: center;
-    padding: 8px;
-    display: flex;
-    flex-direction: column;
-    border-radius: 8px;
-    border: 1px solid var(--cordestaque);
+
+
 }
 
 /* Esses são codigos da pagina descubra*/
@@ -832,6 +861,27 @@ width:35px;
 display: flex;
 flex-direction: row;
 }
+
+/* Codigos de cada uma das paginas institucionais das empresas*/
+
+
+.foto-destaque{
+
+    width: 320px;
+    border-radius: 8px;
+}
+
+
+.historia{
+
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    align-items: center;
+    gap: 10px;
+}
+
+
 
 
 
