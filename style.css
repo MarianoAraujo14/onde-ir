@@ -911,6 +911,35 @@ flex-direction: row;
     gap: 10px;
 }
 
+.imagens-empresa{
+    margin: 10px;
+    justify-content: center;
+    display: flex;
+    gap: 25px;
+}
+
+.botoes{
+
+    text-align: center;
+    margin: 10px;
+
+
+
+
+
+}
+
+.imagens-empresa img{
+
+    border-radius: 8px;
+    width: 320px;
+}
+
+
+
+
+
+
 
 
 
