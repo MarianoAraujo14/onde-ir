@@ -677,8 +677,18 @@ width:35px;
 
     .menu-checkbox:checked ~ .navegacao {
         display: block;
-    }
+    } 
 }
+
+    @media (max-width: 768px){
+        
+        .imagens-empresa{
+
+            display: flex;
+            flex-direction: column;
+        }
+}
+
 
 /* esses são os codicos da pagina quem somos*/
 
